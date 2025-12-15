@@ -1,0 +1,35 @@
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Documentation
+README.md
+QUICKSTART.md
+LICENSE
+
+# Docker
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dependencies (if building inside container)
+node_modules/
